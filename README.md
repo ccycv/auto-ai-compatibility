@@ -1,5 +1,9 @@
 # Asistent AI nativ în mașină — verificarea compatibilității
 
+**English** · [Audi A4 B9 project guide, architecture and voice commands](AUDI-MMI.md) · [Files and their purpose](AUDI-FILES.md)
+
+> **At your own risk.** Modifying an MMI can disable navigation, audio or the entire unit. Read the [project risks and limits](AUDI-MMI.md#before-you-start) before considering any changes.
+
 **Ghid de eligibilitate, nu kit de instalare.** Scopul este un asistent vocal care rulează pe unitatea multimedia originală, folosește microfonul și difuzoarele mașinii și se conectează la internet prin modemul mașinii, fără telefon sau laptop în utilizarea normală.
 
 Ultima actualizare: **23 noiembrie 2026**. Acesta este un proiect independent, neafiliat producătorilor auto.
