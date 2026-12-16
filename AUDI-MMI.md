@@ -2,6 +2,8 @@
 
 **Field guide · 16 December 2026 · One development vehicle**
 
+**[Watch the Audi MMI demo on TikTok](https://vm.tiktok.com/ZN8XKjLJA/)** · [@cristian_is_c](https://www.tiktok.com/@cristian_is_c)
+
 [What worked](#what-worked) · [Architecture](#architecture) · [Try it](#parked-checks) · [Troubleshooting](#troubleshooting) · [File reference](AUDI-FILES.md)
 
 Press the steering-wheel Voice button, ask for a square by name, then say “Navigate there.” On the test car, the assistant used the current town to find the square, displayed it on the Audi map and started the car’s own route guidance. We checked the active route separately by asking about remaining time and fuel use.
