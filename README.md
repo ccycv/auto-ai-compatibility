@@ -2,6 +2,8 @@
 
 **English** · [Audi A4 B9 project guide, architecture and voice commands](AUDI-MMI.md) · [Files and their purpose](AUDI-FILES.md)
 
+**[Watch the Audi MMI demo on TikTok](https://vm.tiktok.com/ZN8XKjLJA/)** · [@cristian_is_c](https://www.tiktok.com/@cristian_is_c)
+
 > **At your own risk.** Modifying an MMI can disable navigation, audio or the entire unit. Read the [project risks and limits](AUDI-MMI.md#before-you-start) before considering any changes.
 
 **Ghid de eligibilitate, nu kit de instalare.** Scopul este un asistent vocal care rulează pe unitatea multimedia originală, folosește microfonul și difuzoarele mașinii și se conectează la internet prin modemul mașinii, fără telefon sau laptop în utilizarea normală.
